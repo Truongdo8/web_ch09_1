@@ -9,7 +9,7 @@
     <h1>Order Your Food</h1>
 
     <form action="OrderServlet" method="post">
-        <!-- action ph?i trùng v?i servlet x? lý -->
+        
         <input type="hidden" name="action" value="selectDishes">
 
         <label><input type="checkbox" name="food" value="Pizza"> Pizza</label><br>
