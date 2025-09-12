@@ -1,4 +1,4 @@
-package murach.oder;
+package murach.order;
 
 public class User {
     private String firstName;

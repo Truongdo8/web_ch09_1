@@ -1,4 +1,4 @@
-package murach.oder;
+package murach.order;
 
 import jakarta.servlet.*;
 import jakarta.servlet.http.*;
